@@ -1,0 +1,12 @@
+[
+{
+"ParameterKey": "Http_Sender",
+"ParameterValue": "/SalesOrder/Prod",
+"DataType": "xsd:string"
+},
+{
+"ParameterKey": "Http_Receiver",
+"ParameterValue": "Https:Prod.com",
+"DataType": "xsd:string"
+}
+]
