@@ -1,7 +1,7 @@
 [
 {
 "ParameterKey": "Http_Sender",
-"ParameterValue": "/SalesOrder/Dev",
+"ParameterValue": "/SalesOrder/Dev1",
 "DataType": "xsd:string"
 },
 {
